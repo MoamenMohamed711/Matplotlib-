@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Matplotlib Guide" width="100%">
+<img src="assets/banner.gif" alt="Matplotlib Guide" width="100%">
 
 # Matplotlib Guide
 
